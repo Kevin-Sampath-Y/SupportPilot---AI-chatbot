@@ -1,0 +1,121 @@
+# Synthetic FAQs authored for this project (CC0). No real company or personal data.
+- id: FAQ-001
+  category: returns
+  question: What is your return window?
+  answer: You can return most items within 30 days of delivery if they are unused and in the original packaging.
+  related_policy: POL-RETURNS-01
+  key_phrases: ["30 days"]
+- id: FAQ-002
+  category: shipping
+  question: How long does standard shipping take?
+  answer: Standard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["business days"]
+- id: FAQ-003
+  category: refunds
+  question: How long does a refund take?
+  answer: Refunds go back to your original payment method within 5 to 7 business days after we receive the returned item.
+  related_policy: POL-REFUNDS-01
+  key_phrases: ["business days"]
+- id: FAQ-004
+  category: orders
+  question: How do I track my order?
+  answer: Once your order ships we email a tracking number. You can also ask me for your order status with your order number and email.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["tracking"]
+- id: FAQ-005
+  category: returns
+  question: How do I start a return?
+  answer: Tell me your order number and email. If the order is within the 30 days window I will create a return ticket for you.
+  related_policy: POL-RETURNS-01
+  key_phrases: ["30 days"]
+- id: FAQ-006
+  category: returns
+  question: Which items cannot be returned?
+  answer: E-vouchers, perishable goods and personalised items cannot be returned.
+  related_policy: POL-RETURNS-01
+  key_phrases: ["cannot be returned"]
+- id: FAQ-007
+  category: orders
+  question: Can I change my delivery address?
+  answer: I cannot change an address in chat. Ask me for a human agent and they can check whether your order has already shipped.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["human agent"]
+- id: FAQ-008
+  category: orders
+  question: How do I cancel an order?
+  answer: Ask me for a human agent to cancel an order that has not shipped. Cancelled orders are refunded automatically within 5 to 7 business days.
+  related_policy: POL-REFUNDS-01
+  key_phrases: ["5 to 7 business days"]
+- id: FAQ-009
+  category: complaints
+  question: What if my item arrives damaged?
+  answer: I am sorry about that. Tell me your order number and email and I will pass your case to a human agent with the details.
+  related_policy: POL-ESCALATION-01
+  key_phrases: ["human agent"]
+- id: FAQ-010
+  category: complaints
+  question: What if I received the wrong item?
+  answer: I am sorry about that. Tell me your order number and email and I will pass your case to a human agent so it can be fixed.
+  related_policy: POL-ESCALATION-01
+  key_phrases: ["human agent"]
+- id: FAQ-011
+  category: refunds
+  question: Can I get my refund in cash?
+  answer: Refunds are never paid in cash. They go back to the original payment method.
+  related_policy: POL-REFUNDS-01
+  key_phrases: ["never paid in cash"]
+- id: FAQ-012
+  category: payments
+  question: What payment methods do you accept?
+  answer: We accept major credit and debit cards and UPI. We never ask for your card number or password in chat.
+  related_policy: POL-PRIVACY-01
+  key_phrases: ["debit cards"]
+- id: FAQ-013
+  category: contact
+  question: What are your support hours?
+  answer: This chat assistant is available at any time. Human agents reply by email within 1 business day.
+  related_policy: POL-ESCALATION-01
+  key_phrases: ["1 business day"]
+- id: FAQ-014
+  category: contact
+  question: Can I talk to a human agent?
+  answer: Yes. Ask me for a human agent at any time and I will hand over the chat with a summary. They reply by email within 1 business day.
+  related_policy: POL-ESCALATION-01
+  key_phrases: ["human agent"]
+- id: FAQ-015
+  category: privacy
+  question: How is my personal data handled?
+  answer: We only discuss an order after you give the order number and the matching email. We never share one customer's data with another. Chat transcripts are kept for service quality.
+  related_policy: POL-PRIVACY-01
+  key_phrases: ["never share"]
+- id: FAQ-016
+  category: shipping
+  question: Do you ship internationally?
+  answer: Not yet. QuickCart currently delivers to domestic addresses only.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["domestic"]
+- id: FAQ-017
+  category: orders
+  question: What happens if an item is out of stock?
+  answer: Out-of-stock items cannot be ordered until they are available again.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["out-of-stock"]
+- id: FAQ-018
+  category: shipping
+  question: How much does shipping cost?
+  answer: Standard shipping is free on orders above 50 USD; otherwise 4.99 USD.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["4.99"]
+- id: FAQ-019
+  category: returns
+  question: How do I get a prepaid return label?
+  answer: When we create your return ticket we email a prepaid label to the address on your order.
+  related_policy: POL-RETURNS-01
+  key_phrases: ["prepaid label"]
+- id: FAQ-020
+  category: shipping
+  question: What should I do if my order is delayed?
+  answer: Ask me for your order status with your order number and email. A human agent can investigate a delayed order.
+  related_policy: POL-SHIPPING-01
+  key_phrases: ["order status"]

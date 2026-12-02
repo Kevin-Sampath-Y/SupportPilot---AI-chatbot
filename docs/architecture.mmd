@@ -1,0 +1,21 @@
+flowchart LR
+  U([Customer]) --> UI[Customer app :8501<br/>login · chat · orders]
+  UI -- SSE /chat/stream --> API[FastAPI]
+  UI -- /v1 REST --> API
+  subgraph Brain[LangGraph agent - bounded tool loop]
+    direction TB
+    P[prepare<br/>sanitise · injection screen<br/>identity · sentiment · memory] --> L[llm_step<br/>Gemini chain → demo brain]
+    L -- tool calls --> T[tool_step<br/>8 tools · access control]
+    T --> L
+    L --> V[verify<br/>fact check · escalation policy]
+    V -- unsupported claim --> R[repair once] --> L
+    V --> F[finish<br/>fallback composer · redaction · memory]
+  end
+  API --> Brain
+  T -- X-Customer-Token --> API2[/Business API (v1 routes)<br/>orders · returns · tickets · OTP/]
+  T --> KB[(Chroma KB<br/>hashing + Gemini semantic)]
+  API2 --> DB[(Neon Postgres<br/>SQLite offline)]
+  Brain -. checkpoints .-> DB
+  A([Support agent]) --> CON[Agent app :8502<br/>login · inbox · approvals · team]
+  CON -- X-Agent-Token --> API2
+  API2 -. human reply .-> UI
