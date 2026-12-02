@@ -7,7 +7,7 @@ asks before it changes anything, and hands over to a human when it should. **Syn
 **Stack:** Python 3.11+ · LangGraph (tool-calling agent) · Gemini (optional, free tier) · FastAPI · **Neon Postgres** (SQLite offline) ·
 Chroma (hybrid retrieval) · Streamlit (multi-page UI) · pytest + ruff.
 
-![chat](docs/evidence/v2-02-multi-order.png)
+![chat](docs/evidence/v21-03-customer-chat-handoff.png)
 
 ## What's new in v2 (vs. v1)
 | v1 weakness | v2 answer |
