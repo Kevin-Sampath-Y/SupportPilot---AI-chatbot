@@ -6,7 +6,7 @@
 
 - mode: `offline`
 - LLM_MODE: `off`
-- GEMINI_MODEL: `gemini-3.8-flash`
+- GEMINI_MODEL: `gemini-3.5-flash-lite`
 - SEED: `42`
 - EMBEDDING_BACKEND: `hashing`
 - MIN_RETRIEVAL_SCORE: `0.2`
